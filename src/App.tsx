@@ -38,7 +38,7 @@ const NotFoundPage: React.FC = () => (
     <div className="glass-panel rounded-3xl p-10">
       <h1 className="font-display text-3xl font-extrabold text-white">404 — Page Not Found</h1>
       <p className="mt-2 text-sm text-slate-400">
-        The route you requested does not exist on ImproveX 2.0.
+        The route you requested does not exist on ImproveX.
       </p>
       <Link
         to="/"
