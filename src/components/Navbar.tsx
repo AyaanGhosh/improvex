@@ -52,15 +52,12 @@ export const Navbar: React.FC = () => {
         <Link to="/" className="group flex shrink-0 items-center gap-2.5 whitespace-nowrap">
           <img
             src="/assets/logo.svg"
-            alt="ImproveX 2.0"
+            alt="ImproveX"
             className="h-9 w-9 rounded-xl transition-transform duration-300 group-hover:scale-105"
           />
           <div className="flex flex-col">
             <span className="font-display text-lg font-extrabold tracking-tight text-white">
-              Improve<span className="text-fuchsia-400">X</span>{' '}
-              <span className="rounded-md bg-violet-500/20 px-1.5 py-0.5 text-[10px] font-semibold text-cyan-300">
-                2.0
-              </span>
+              Improve<span className="text-fuchsia-400">X</span>
             </span>
           </div>
         </Link>
